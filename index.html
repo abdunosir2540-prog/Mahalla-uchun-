@@ -1,0 +1,553 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    id="metaDescription"
+    name="description"
+    content="Mening Mahallam — mahalla aholisi o'rtasida ishsizlikni kamaytirish, kasb-hunar, bo'sh ish o'rinlari va tadbirkorlikka yo'naltirish platformasi."
+  />
+  <title id="pageTitle">Mening Mahallam — Bandlik va Kasbga Yo'naltirish</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-mark" id="brandLink">
+        <span class="brand-badge" aria-hidden="true">M</span>
+        <span class="brand-text">
+          <strong data-i18n="brandName">Mening Mahallam</strong>
+          <small data-i18n="brandSub">Bandlik va ko'mak maydoni</small>
+        </span>
+      </a>
+
+      <nav class="header-nav" id="mainNav">
+        <a href="#jarayon" data-i18n="navProcess">Jarayon</a>
+        <a href="#yonalishlar" data-i18n="navTracks">Yo'nalishlar</a>
+        <a href="#masullar" data-i18n="navRoles">Mas'ullar</a>
+        <a href="#savollar" data-i18n="navFaq">Savollar</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switcher" role="group" id="langSwitcher">
+          <button type="button" class="lang-btn is-active" data-lang="uz">UZ</button>
+          <button type="button" class="lang-btn" data-lang="ru">RU</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+
+        <button
+          type="button"
+          class="btn btn-primary btn-sm"
+          data-open-quiz="quiz"
+          data-i18n="openQuizBtn"
+        >
+          Viktorinani ochish
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="heroEyebrow">Mahalla bandlik dasturi</p>
+          <h1 data-i18n="heroTitle">Har bir mahalladosh uchun aniq kasb, ish yoki daromad yo'li</h1>
+          <p class="hero-lead" data-i18n="heroLead">
+            Saytga kirishingiz bilan ochiladigan qisqa viktorina orqali holatingiz,
+            qiziqishingiz va tajribangizni aniqlaymiz. Ma'lumotlaringiz mahalla
+            mas'ullariga yuborilib, sizga mos yo'nalish bo'yicha bog'laniladi.
+          </p>
+
+          <div class="hero-cta-group">
+            <button
+              type="button"
+              class="btn btn-primary"
+              data-open-quiz="quiz"
+              data-i18n="heroPrimaryCta"
+            >
+              Viktorinadan o'tish (5 savol)
+            </button>
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-open-quiz="form"
+              data-i18n="heroSecondaryCta"
+            >
+              To'g'ridan-to'g'ri ma'lumot qoldirish
+            </button>
+          </div>
+        </div>
+
+        <aside class="hero-panel" id="heroPanel">
+          <p class="eyebrow" data-i18n="panelEyebrow">Amaliy tartib</p>
+          <h2 data-i18n="panelTitle">Bir daqiqalik aniqlash, aniq yo'naltirish</h2>
+          <ul class="panel-list">
+            <li>
+              <span class="step-num">01</span>
+              <div>
+                <strong data-i18n="panelStep1Title">Holat va maqsadni belgilash</strong>
+                <p data-i18n="panelStep1Desc">
+                  Ish izlash, kasb o'rganish yoki o'z ishini boshlash ehtiyoji aniqlanadi.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num">02</span>
+              <div>
+                <strong data-i18n="panelStep2Title">Aholi ma'lumotlarini qoldirish</strong>
+                <p data-i18n="panelStep2Desc">
+                  Ism, telefon, mahalla manzili va ijtimoiy toifa tartibli kiritiladi.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="step-num">03</span>
+              <div>
+                <strong data-i18n="panelStep3Title">Telegram bot orqali tezkor uzatish</strong>
+                <p data-i18n="panelStep3Desc">
+                  Murojaat mas'ul xodimlarga tushunarli hisobot shaklida yetkaziladi.
+                </p>
+              </div>
+            </li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section id="jarayon" class="section-block">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="processEyebrow">3 qadamda jarayon</p>
+          <h2 data-i18n="processTitle">Ishsizlikni kamaytirishga qaratilgan sodda oqim</h2>
+          <p data-i18n="processDesc">
+            Ortiqcha qog'ozbozliksiz — avval ehtiyoj aniqlanadi, keyin mahalla
+            mas'ullari bilan aniq amaliy qadam belgilanadi.
+          </p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <span class="step-num">01</span>
+            <h3 data-i18n="step1Title">Viktorinadan o'ting</h3>
+            <p data-i18n="step1Desc">
+              5 ta amaliy savolga javob berib, joriy bandlik holatingiz va qaysi
+              sohada ishlash yoki o'qish niyatingiz borligini ko'rsating.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-num">02</span>
+            <h3 data-i18n="step2Title">Anketani to'ldiring</h3>
+            <p data-i18n="step2Desc">
+              Bog'lanish uchun telefon raqami, mahalla/ko'cha manzili va qisqa
+              izohingizni qoldiring.
+            </p>
+          </article>
+
+          <article class="step-card">
+            <span class="step-num">03</span>
+            <h3 data-i18n="step3Title">Yo'nalish bo'yicha bog'laning</h3>
+            <p data-i18n="step3Desc">
+              Ma'lumotlaringiz Telegram bot orqali mas'ullarga tushadi va sizga
+              mos kurs, ish o'rni yoki subsidiya imkoniyati taklif etiladi.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="yonalishlar" class="section-block section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="tracksEyebrow">Bandlik yo'nalishlari</p>
+          <h2 data-i18n="tracksTitle">Mahalla aholisi uchun 4 asosiy ko'mak yo'nalishi</h2>
+          <p data-i18n="tracksDesc">
+            Har bir fuqaroning tayyorgarligi va oilaviy sharoitiga qarab mos
+            yechim tanlanadi.
+          </p>
+        </div>
+
+        <div class="tracks-grid">
+          <article class="track-card">
+            <span class="track-tag" data-i18n="track1Tag">Tezkor ish</span>
+            <h3 data-i18n="track1Title">Bo'sh ish o'rinlariga joylashtirish</h3>
+            <p data-i18n="track1Desc">
+              Mahalla va tuman hududidagi korxonalar, savdo nuqtalari hamda xizmat
+              ko'rsatish obyektlarida mavjud ish o'rinlariga yo'naltirish.
+            </p>
+            <button
+              type="button"
+              class="text-link-btn"
+              data-open-quiz="quiz"
+              data-i18n="track1Cta"
+            >
+              Shu yo'nalish bo'yicha testdan o'tish
+            </button>
+          </article>
+
+          <article class="track-card">
+            <span class="track-tag" data-i18n="track2Tag">Kasb va ko'nikma</span>
+            <h3 data-i18n="track2Title">Kasb-hunar va raqamli kurslar</h3>
+            <p data-i18n="track2Desc">
+              Tajribasi kam yoki yangi sohani o'rganmoqchi bo'lgan yoshlar va
+              fuqarolar uchun amaliy o'quv kurslariga yo'llanma.
+            </p>
+            <button
+              type="button"
+              class="text-link-btn"
+              data-open-quiz="quiz"
+              data-i18n="track2Cta"
+            >
+              Kursga mosligini tekshirish
+            </button>
+          </article>
+
+          <article class="track-card">
+            <span class="track-tag" data-i18n="track3Tag">Tadbirkorlik</span>
+            <h3 data-i18n="track3Title">Subsidiya, mikrokredit va uskuna</h3>
+            <p data-i18n="track3Desc">
+              O'zini-o'zi band qilish, kichik ishlab chiqarish yoki xizmat ko'rsatishni
+              boshlash uchun zarur asbob-uskuna va maslahat yordami.
+            </p>
+            <button
+              type="button"
+              class="text-link-btn"
+              data-open-quiz="quiz"
+              data-i18n="track3Cta"
+            >
+              Imkoniyatni aniqlash
+            </button>
+          </article>
+
+          <article class="track-card">
+            <span class="track-tag" data-i18n="track4Tag">Uyda daromad</span>
+            <h3 data-i18n="track4Title">Kasanachilik va masofaviy ish</h3>
+            <p data-i18n="track4Desc">
+              Uyda turib tikuvchilik, pazandachilik, hunarmandchilik yoki masofaviy
+              xizmatlar orqali barqaror daromad topish yo'llari.
+            </p>
+            <button
+              type="button"
+              class="text-link-btn"
+              data-open-quiz="quiz"
+              data-i18n="track4Cta"
+            >
+              Uyda ishlash yo'lini topish
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="masullar" class="section-block">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="rolesEyebrow">Mahalla ko'mak tizimi</p>
+          <h2 data-i18n="rolesTitle">Murojaatlar qaysi mas'ullar bilan ishlanadi?</h2>
+          <p data-i18n="rolesDesc">
+            Viktorina natijasi va aholi ma'lumotlari tegishli yo'nalish bo'yicha
+            mahalla darajasida ko'rib chiqiladi.
+          </p>
+        </div>
+
+        <div class="roles-grid">
+          <article class="role-card">
+            <h3 data-i18n="role1Title">Hokim yordamchisi</h3>
+            <p data-i18n="role1Desc">
+              Tadbirkorlik tashabbuslari, subsidiya, mikrokredit, asbob-uskuna va
+              aholini daromadli mehnatga jalb etish masalalari.
+            </p>
+          </article>
+
+          <article class="role-card">
+            <h3 data-i18n="role2Title">Yoshlar yetakchisi</h3>
+            <p data-i18n="role2Desc">
+              Yoshlarni kasb-hunar o'rganish, IT va zamonaviy yo'nalishlar,
+              amaliyot hamda birinchi ish o'rniga yo'naltirish.
+            </p>
+          </article>
+
+          <article class="role-card">
+            <h3 data-i18n="role3Title">Xotin-qizlar faoli va bandlik koordinatori</h3>
+            <p data-i18n="role3Desc">
+              Ayollar bandligi, kasanachilik, uyda ishlash imkoniyatlari va
+              bo'sh ish o'rinlari bilan bog'lash jarayonlari.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="savollar" class="section-block section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow" data-i18n="faqEyebrow">Ko'p beriladigan savollar</p>
+          <h2 data-i18n="faqTitle">Aholini o'ylantiradigan asosiy savollar</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary data-i18n="faq1Q">Viktorinadan o'tish va ma'lumot qoldirish pullikmi?</summary>
+            <p data-i18n="faq1A">
+              Yo'q, platformadan foydalanish, viktorinadan o'tish va mahalla
+              mas'ullariga murojaat qoldirish mutlaqo bepul.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq2Q">Oldin ish tajribam yoki maxsus diplomim bo'lmasa-chi?</summary>
+            <p data-i18n="faq2A">
+              Viktorinada tajriba darajangizni ko'rsatasiz. Shunga ko'ra 0 dan
+              o'rgatuvchi kurslar, shogirdlik yoki boshlang'ich ish o'rinlari
+              tavsiya etiladi.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq3Q">Ma'lumotlarim qayerga va qanday shaklda boradi?</summary>
+            <p data-i18n="faq3A">
+              Siz kiritgan ma'lumotlar va viktorina javoblari mahalla dasturi
+              uchun sozlangan Telegram botga tartibli xabar ko'rinishida yuboriladi.
+            </p>
+          </details>
+
+          <details class="faq-item">
+            <summary data-i18n="faq4Q">Viktorinani yopsam, keyin yana qaytadan boshlay olamanmi?</summary>
+            <p data-i18n="faq4A">
+              Ha, sahifadagi istalgan "Viktorinani ochish" tugmasi orqali testni
+              qayta ochishingiz va ma'lumotlaringizni yuborishingiz mumkin.
+            </p>
+          </details>
+        </div>
+
+        <div class="bottom-cta">
+          <div>
+            <h3 data-i18n="bottomCtaTitle">Bugunoq o'zingizga mos bandlik yo'nalishini aniqlang</h3>
+            <p data-i18n="bottomCtaDesc">
+              5 ta savolga javob bering va ma'lumotlaringizni mas'ullarga yuboring.
+            </p>
+          </div>
+          <button
+            type="button"
+            class="btn btn-primary"
+            data-open-quiz="quiz"
+            data-i18n="bottomCtaBtn"
+          >
+            Viktorinani boshlash
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong data-i18n="brandName">Mening Mahallam</strong>
+        <p data-i18n="footerDesc">
+          Mahalla aholisi o'rtasida ishsizlikni kamaytirish va bandlikka ko'maklashish loyihasi.
+        </p>
+      </div>
+      <div class="footer-actions">
+        <button
+          type="button"
+          class="btn btn-secondary btn-sm"
+          data-open-quiz="quiz"
+          data-i18n="reopenQuizBtn"
+        >
+          Testni qayta ochish
+        </button>
+        <span class="footer-note" data-i18n="footerNote">O'zbekiston · Mahalla tizimi</span>
+        <button
+          type="button"
+          id="openAdminBtn"
+          class="admin-trigger-btn"
+          data-i18n="adminTriggerBtn"
+        >
+          Admin
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Aholi viktorina va anketa modali -->
+  <div
+    id="quizModal"
+    class="quiz-overlay"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="quizModalTitle"
+    aria-hidden="true"
+  >
+    <div class="quiz-dialog" tabindex="-1">
+      <div class="quiz-topbar">
+        <div class="quiz-brand-meta">
+          <span class="quiz-pill" data-i18n="brandName">Mening Mahallam</span>
+          <span id="quizStepCounter" class="quiz-counter">Savol 1 / 5</span>
+        </div>
+
+        <button
+          type="button"
+          id="closeQuizBtn"
+          class="icon-close-btn"
+          data-i18n-aria="closeQuizAria"
+          aria-label="Viktorinani yopish va sahifani ko'rish"
+        >
+          &times;
+        </button>
+      </div>
+
+      <div class="progress-segments" id="progressSegments" aria-hidden="true"></div>
+
+      <div id="quizBody" class="quiz-body"></div>
+
+      <div class="quiz-footerbar">
+        <button type="button" id="backQuizBtn" class="btn btn-ghost btn-sm" hidden data-i18n="backBtn">
+          Orqaga
+        </button>
+        <span class="quiz-trust-note" data-i18n="quizTrustNote">
+          Ma'lumotlar mahalla mas'ullari uchun Telegram botga yuboriladi.
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Alohida himoyalangan Admin Panel modali (Telegram bot sozlamalari) -->
+  <div
+    id="adminModal"
+    class="quiz-overlay"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="adminModalTitle"
+    aria-hidden="true"
+  >
+    <div class="quiz-dialog admin-dialog" tabindex="-1">
+      <div class="quiz-topbar">
+        <div class="quiz-brand-meta">
+          <span class="quiz-pill" data-i18n="adminPill">Admin Panel</span>
+          <span id="tgConnectionBadge" class="tg-badge" data-i18n="tgStatusDisconnected">
+            Ulanmagan
+          </span>
+        </div>
+
+        <button
+          type="button"
+          id="closeAdminBtn"
+          class="icon-close-btn"
+          aria-label="Admin panelni yopish"
+        >
+          &times;
+        </button>
+      </div>
+
+      <!-- 1-holat: Admin parol bilan kirish -->
+      <div id="adminLoginView" class="quiz-body">
+        <h2 id="adminModalTitle" class="question-title" data-i18n="adminLoginTitle">
+          Mas'ul xodim (Admin) kirishi
+        </h2>
+        <p class="question-subtitle" data-i18n="adminLoginDesc">
+          Telegram bot tokeni va Chat ID sozlamalarini faqat vakolatli administrator o'zgartira oladi.
+        </p>
+
+        <form id="adminLoginForm" class="tg-form" novalidate>
+          <div class="form-field">
+            <label for="adminPasswordInput" data-i18n="adminPassLabel">Admin paroli *</label>
+            <input
+              id="adminPasswordInput"
+              type="password"
+              autocomplete="current-password"
+              placeholder="••••••••"
+            />
+          </div>
+
+          <div id="adminLoginError" class="form-error" role="alert" hidden></div>
+
+          <div class="tg-btn-row">
+            <button type="submit" class="btn btn-primary btn-sm" data-i18n="adminLoginBtn">
+              Kirish
+            </button>
+          </div>
+        </form>
+      </div>
+
+      <!-- 2-holat: Telegram bot ulash va tekshirish paneli -->
+      <div id="adminPanelView" class="quiz-body" hidden>
+        <div class="admin-panel-head">
+          <div>
+            <h2 class="question-title" data-i18n="tgSectionTitle">
+              Telegram bot sozlamalari
+            </h2>
+            <p class="question-subtitle" data-i18n="tgSectionDesc">
+              Bot Token va Chat ID ni kiriting, saqlang va sinov xabari yuborib aloqani tekshiring.
+            </p>
+          </div>
+          <button type="button" id="adminLogoutBtn" class="btn btn-ghost btn-sm" data-i18n="adminLogoutBtn">
+            Chiqish
+          </button>
+        </div>
+
+        <form id="telegramConnectForm" class="tg-form" novalidate>
+          <div class="form-field">
+            <label for="tgBotTokenInput" data-i18n="tgTokenLabel">
+              Telegram Bot Token *
+            </label>
+            <input
+              id="tgBotTokenInput"
+              name="tgBotToken"
+              type="password"
+              autocomplete="off"
+              placeholder="123456789:ABCdefGHIjklMNOpqrsTUVwxyz"
+            />
+          </div>
+
+          <div class="form-field">
+            <label for="tgChatIdInput" data-i18n="tgChatIdLabel">
+              Chat ID (Guruh yoki mas'ul xodim ID raqami) *
+            </label>
+            <input
+              id="tgChatIdInput"
+              name="tgChatId"
+              type="text"
+              autocomplete="off"
+              placeholder="-1001234567890 yoki 987654321"
+            />
+          </div>
+
+          <div id="tgConnectFeedback" class="tg-feedback" role="alert" hidden></div>
+
+          <div class="tg-btn-row">
+            <button type="submit" id="saveTgConfigBtn" class="btn btn-primary btn-sm" data-i18n="tgSaveBtn">
+              Sozlamani saqlash
+            </button>
+            <button type="button" id="testTgSendBtn" class="btn btn-secondary btn-sm" data-i18n="tgTestBtn">
+              Test xabar yuborish
+            </button>
+            <button type="button" id="clearTgConfigBtn" class="btn btn-ghost btn-sm" data-i18n="tgClearBtn">
+              Tozalash
+            </button>
+          </div>
+        </form>
+
+        <div class="admin-guide-box">
+          <strong data-i18n="tgGuideTitle">Qisqa yo'riqnoma:</strong>
+          <ol class="admin-guide-steps">
+            <li data-i18n="tgStep1Desc">Telegramda @BotFather ga /newbot yuboring va HTTP API tokenni oling.</li>
+            <li data-i18n="tgStep2Desc">Mas'ullar guruhiga botni qo'shing va Chat ID raqamini kiriting.</li>
+            <li data-i18n="tgStep3Desc">Sozlamani saqlab, "Test xabar yuborish" tugmasi bilan tekshiring.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
